@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AJclips Sched — Local Desktop Social Media Scheduler</title>
+  <style>
+    :root { --bg: #f5f7fa; --card: #ffffff; --text: #0f172a; --muted: #64748b; --primary: #00a99d; --border: #e2e8f0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 48px 20px 64px; }
+    header { margin-bottom: 32px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; margin-bottom: 14px; }
+    .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--primary); }
+    h1 { font-size: 32px; letter-spacing: -0.02em; line-height: 1.2; margin-bottom: 12px; }
+    p.lead { color: var(--muted); font-size: 16px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 24px; margin-bottom: 18px; }
+    h2 { font-size: 18px; margin-bottom: 10px; }
+    ul { padding-left: 20px; color: #334155; }
+    li { margin-bottom: 6px; }
+    footer { margin-top: 28px; font-size: 14px; color: var(--muted); display: flex; gap: 18px; flex-wrap: wrap; }
+    a { color: var(--primary); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><span class="dot"></span> AJclips Sched</div>
+      <h1>Local Desktop Video Scheduling &amp; Publishing Studio</h1>
+      <p class="lead">AJclips Sched is a lightweight desktop application that runs locally on macOS to help creators preview short-form video clips, customize captions and hashtags, and publish videos to their own connected social accounts.</p>
+    </header>
+
+    <div class="card">
+      <h2>How TikTok Integration Works</h2>
+      <ul>
+        <li><strong>Login Kit (<code>user.info.basic</code>):</strong> Users explicitly authorize their own TikTok account through TikTok's official OAuth 2.0 screen.</li>
+        <li><strong>Content Posting API (<code>video.upload</code>, <code>video.publish</code>):</strong> Users preview their video, edit captions and hashtags, choose privacy settings, and explicitly click Publish to upload their video to TikTok.</li>
+        <li><strong>Local-First Privacy:</strong> All video files, scheduling queues, and OAuth tokens stay strictly on the user's own computer. No data is sent to third-party servers.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Key Features</h2>
+      <ul>
+        <li>Per-platform caption, hashtag, and mention editor with live post preview</li>
+        <li>Visual content calendar with drag-and-drop rescheduling</li>
+        <li>Local media library organized by creator folders</li>
+        <li>Direct publishing using official platform APIs</li>
+      </ul>
+    </div>
+
+    <footer>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <span>&copy; 2026 AJclips Sched</span>
+    </footer>
+  </div>
+</body>
+</html>
